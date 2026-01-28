@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="sr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AGAPI PIZZA | Autentična Pizza u Nišu</title>
+    <meta name="description"
+        content="Agapi Pizza - Uživajte u autentičnim pizzama, canotto stilu i ukusnim sendvičima u srcu Niša.">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&family=Roboto:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header id="main-header">
+        <div class="container">
+            <a href="#" class="logo">
+                <img src="agapi-pizza-logo.jpg" alt="Agapi Pizza Logo">
+            </a>
+
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="#hero">Početna</a></li>
+                    <li><a href="#menu">Meni</a></li>
+                    <li><a href="#delivery">Dostava</a></li>
+                    <li><a href="#featured">Izdvojeno</a></li>
+                    <li><a href="#contact">Kontakt</a></li>
+                </ul>
+            </nav>
+
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero fade-in" id="hero">
+        <div class="container">
+            <h1>LJUBAV PREMA<br>PIZZI</h1>
+            <p>Isprobajte naše specijalitete, od klasičnih do canotto stil pizza. Agapi znači ljubav.</p>
+            <a href="#menu" class="btn">Pogledaj Meni</a>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu fade-in" id="menu">
+        <div class="container">
+            <h2>Naš Meni</h2>
+
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">Sve</button>
+                <button class="filter-btn" data-filter="pizze">Pizze</button>
+                <button class="filter-btn" data-filter="canotto">Canotto</button>
+                <button class="filter-btn" data-filter="sendvici">Sendviči</button>
+                <button class="filter-btn" data-filter="pice">Piće</button>
+            </div>
+
+            <div class="menu-grid" id="menu-grid">
+                <!-- Pizze -->
+                <div class="menu-card" data-category="pizze">
+                    <img src="img/capricciosa.webp" alt="Capricciosa" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Capricciosa</h3>
+                        <p class="menu-desc">Klasik sa šunkom, pečurkama i sirom.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="pizze">
+                    <img src="img/margherita.webp" alt="Margherita" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Margherita</h3>
+                        <p class="menu-desc">Pelat, mocarela, bosiljak.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="pizze">
+                    <img src="img/bergamo.webp" alt="Bergamo" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Bergamo</h3>
+                        <p class="menu-desc">Bogata ukusima Italije.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="pizze">
+                    <img src="img/bacon.webp" alt="Bacon" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Bacon</h3>
+                        <p class="menu-desc">Idealna za ljubitelje slanine.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="pizze">
+                    <img src="img/soprano---ljuta.webp" alt="Soprano Ljuta" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Soprano - Ljuta</h3>
+                        <p class="menu-desc">Za one koji vole pikantno.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="pizze">
+                    <img src="img/giros-pizza-32cm.webp" alt="Giros Pizza" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Giros Pizza</h3>
+                        <p class="menu-desc">Spoj Grčke i Italije.</p>
+                    </div>
+                </div>
+
+                <!-- Canotto Stil -->
+                <div class="menu-card" data-category="canotto">
+                    <img src="img/canotto-mortadela.webp" alt="Canotto Mortadela" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Canotto Mortadela</h3>
+                        <p class="menu-desc">Napolitanski stil sa mortadelom.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="canotto">
+                    <img src="img/canotto-sa-pistacima.webp" alt="Canotto Pistaći" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Canotto sa Pistaćima</h3>
+                        <p class="menu-desc">Jedinstven ukus pistaća.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="canotto">
+                    <img src="img/canotto-bianco-nero.webp" alt="Canotto Bianco Nero" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Canotto Bianco Nero</h3>
+                        <p class="menu-desc">Slatka canotto pizza.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="canotto">
+                    <img src="img/canotto-agapi.webp" alt="Canotto Agapi" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Canotto Agapi</h3>
+                        <p class="menu-desc">Naš specijalitet kuće.</p>
+                    </div>
+                </div>
+
+                <!-- Sendviči -->
+                <div class="menu-card" data-category="sendvici">
+                    <img src="img/agapi-sendvic.webp" alt="Agapi Sendvič" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Agapi Sendvič</h3>
+                        <p class="menu-desc">Bogato punjen, svež i ukusan.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="sendvici">
+                    <img src="img/sendvic-sa-dimljenim-vratom.webp" alt="Sendvič Vrat" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Sendvič sa dimljenim vratom</h3>
+                        <p class="menu-desc">Domaći dimljeni vrat i prilozi.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="sendvici">
+                    <img src="img/sendvic-sa-tunom.webp" alt="Sendvič Tuna" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Sendvič sa Tunom</h3>
+                        <p class="menu-desc">Lagan i zdrav izbor.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="sendvici">
+                    <img src="img/sendvic-bresaola.webp" alt="Sendvič Bresaola" class="menu-img" loading="lazy">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Sendvič Bresaola</h3>
+                        <p class="menu-desc">Italijanska bresaola u svežoj lepinji.</p>
+                    </div>
+                </div>
+
+                <!-- Piće -->
+                <div class="menu-card" data-category="pice">
+                    <img src="img/coca-cola-0.33l.webp" alt="Coca Cola" class="menu-img" style="object-fit: contain;">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Coca Cola 0.33l</h3>
+                        <p class="menu-desc">Osveženje uz svaki obrok.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="pice">
+                    <img src="img/heineken-0.33l.webp" alt="Heineken" class="menu-img" style="object-fit: contain;">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Heineken 0.33l</h3>
+                        <p class="menu-desc">Hladno pivo uz dobru pizzu.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Delivery Section -->
+    <section class="delivery fade-in" id="delivery">
+        <div class="container">
+            <h2>Naručite Dostavu</h2>
+            <p>Uživajte u Agapi pizzi gde god da se nalazite.</p>
+            <div class="delivery-grid">
+                <a href="https://wolt.com/sr/srb/nis/restaurant/agapi" target="_blank" class="btn-delivery wolt-bg">
+                    <i class="fas fa-motorcycle"></i> Naruči na Wolt-u
+                </a>
+                <a href="https://glovoapp.com/sr/rs/nis/stores/agapi-pizza" target="_blank"
+                    class="btn-delivery glovo-bg">
+                    <i class="fas fa-bicycle"></i> Naruči na Glovo-u
+                </a>
+                <a href="https://misterd.rs/place/agapi-pizza-dostava" target="_blank" class="btn-delivery misterd-bg">
+                    <i class="fas fa-car"></i> Naruči na Mister D
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Section -->
+    <section class="featured fade-in" id="featured">
+        <div class="container">
+            <h2>Izdvojeno</h2>
+            <div class="slider-container">
+                <div class="slider-wrapper">
+                    <div class="slider" id="featured-slider">
+                        <!-- Slide 1 -->
+                        <div class="slide">
+                            <div class="slide-content">
+                                <img src="img/canotto-agapi.webp" alt="Canotto Agapi" class="slide-img">
+                                <div class="slide-info">
+                                    <h3>Canotto Agapi</h3>
+                                    <p>Naš potpis. Savršeno testo i najkvalitetniji sastojci. Probajte ljubav.</p>
+                                    <a href="#menu" class="btn">Naruči Odmah</a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 2 -->
+                        <div class="slide">
+                            <div class="slide-content">
+                                <img src="img/capricciosa.webp" alt="Capricciosa" class="slide-img">
+                                <div class="slide-info">
+                                    <h3>Capricciosa</h3>
+                                    <p>Omiljeni klasik pripremljen po našoj recepturi. Uvek dobar izbor.</p>
+                                    <a href="#menu" class="btn">Naruči</a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 3 -->
+                        <div class="slide">
+                            <div class="slide-content">
+                                <img src="img/agapi-sendvic.webp" alt="Agapi Sendvič" class="slide-img">
+                                <div class="slide-info">
+                                    <h3>Agapi Sendvič</h3>
+                                    <p>Više od sendviča. Kompletan i ukusan obrok u svakom trenutku.</p>
+                                    <a href="#menu" class="btn">Probaj</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Nav -->
+                <div class="slider-nav">
+                    <button class="nav-btn" id="prev-slide"><i class="fas fa-chevron-left"></i></button>
+                    <button class="nav-btn" id="next-slide"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact fade-in" id="contact">
+        <div class="container">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h2>Kontakt & Lokacija</h2>
+                    <p style="margin-bottom: 3rem;">Posetite nas u Nišu.</p>
+
+                    <div>
+                        <h3>Adresa</h3>
+                        <p>Vojvode Tankosića 9, Niš 18000</p>
+                    </div>
+
+                    <div>
+                        <h3>Telefon</h3>
+                        <p><a href="tel:0611353517" style="color: inherit; text-decoration: none;">061 1353517</a>
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3>Radno Vreme</h3>
+                        <p>Pon - Pet: 09:00 - 23:30<br>Ned: 14:00 - 23:30<br>Sub: Zatvoreno</p>
+                    </div>
+                </div>
+
+                <div class="map-container">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2902.8!2d21.9067!3d43.3232!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4755b19b710e7b87%3A0xcacc3f34860b25cc!2sAgapi%20pizza!5e0!3m2!1sen!2srs!4v1700000000000"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="#" class="logo">
+                        <img src="agapi-pizza-logo.jpg" alt="Agapi Pizza Logo">
+                    </a>
+                    <p style="margin-top: 1.5rem;">Najbolja pizza u gradu.</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/agapi.pizza/?hl=en" target="_blank"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/agapi.pizza/" target="_blank"><i
+                                class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3>Navigacija</h3>
+                    <ul class="footer-links">
+                        <li><a href="#hero">Početna</a></li>
+                        <li><a href="#menu">Meni</a></li>
+                        <li><a href="#featured">Izdvojeno</a></li>
+                        <li><a href="#contact">Kontakt</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Dostava</h3>
+                    <ul class="footer-links">
+                        <li><a href="https://wolt.com/sr/srb/nis/restaurant/agapi" target="_blank">Wolt</a></li>
+                        <li><a href="https://glovoapp.com/sr/rs/nis/stores/agapi-pizza" target="_blank">Glovo</a></li>
+                        <li><a href="https://misterd.rs/place/agapi-pizza-dostava" target="_blank">Mister D</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div style="text-align: center; color: #444; font-size: 12px; margin-top: 3rem;">
+                &copy; 2026 AGAPI PIZZA. Sva prava zadržana.<br>
+                <div style="margin-top: 10px; opacity: 0.8;">
+                    Napravio <a href="https://amplifybusiness.pro" target="_blank"
+                        style="color: inherit; text-decoration: none;">amplifybusiness.pro</a> <br>
+                    Instagram: <a href="https://www.instagram.com/pojacajbiznis" target="_blank"
+                        style="color: inherit; text-decoration: none;">instagram.com/pojacajbiznis</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Sticky Header
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('main-header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile Menu
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu').querySelector('ul');
+
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            hamburger.querySelector('i').classList.toggle('fa-bars');
+            hamburger.querySelector('i').classList.toggle('fa-times');
+            document.getElementById('main-header').classList.toggle('menu-active');
+        });
+
+        // Close menu on link click
+        navMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                hamburger.querySelector('i').classList.add('fa-bars');
+                hamburger.querySelector('i').classList.remove('fa-times');
+                document.getElementById('main-header').classList.remove('menu-active');
+            });
+        });
+
+        // Filtering
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const menuItems = document.querySelectorAll('.menu-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const filter = btn.dataset.filter;
+
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                menuItems.forEach(item => {
+                    if (filter === 'all' || item.dataset.category === filter) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Slider
+        const slider = document.getElementById('featured-slider');
+        const slides = document.querySelectorAll('.slide');
+        const prevBtn = document.getElementById('prev-slide');
+        const nextBtn = document.getElementById('next-slide');
+        let currentSlide = 0;
+
+        function updateSlider() {
+            slider.style.transform = `translateX(-${currentSlide * 100}%)`;
+        }
+
+        nextBtn.addEventListener('click', () => {
+            currentSlide = (currentSlide + 1) % slides.length;
+            updateSlider();
+        });
+
+        prevBtn.addEventListener('click', () => {
+            currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+            updateSlider();
+        });
+
+        // Animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('appear');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.fade-in').forEach(sec => observer.observe(sec));
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,338 @@
+{
+    "item_0": {
+        "key": "capricciosa",
+        "name": "Capricciosa",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/505b6ca4-69c2-11ed-909c-ce77d288990e_unnamed__4_.jpeg",
+        "desc": ""
+    },
+    "item_1": {
+        "key": "agapi-sendvic",
+        "name": "Agapi sendvič",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/07f056b6-b97b-11ec-97f7-22fa86e19710_agapi_sendvic.jpeg",
+        "desc": ""
+    },
+    "item_2": {
+        "key": "gorgonzola-&-vrat",
+        "name": "Gorgonzola & vrat",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60d062e21f4cacd242668ca7/57b0d066-674c-11ed-afc7-5ed19d585a05_gorgonzola___vrat.jpeg",
+        "desc": ""
+    },
+    "item_3": {
+        "key": "bacon",
+        "name": "Bacon",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/90c53f7c-b97d-11ec-9b39-1a04143a5406_bacon.jpeg",
+        "desc": ""
+    },
+    "item_4": {
+        "key": "margherita",
+        "name": "Margherita",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/596f5026-69c2-11ed-8419-36cf3eafd91d_unnamed__5_.jpeg",
+        "desc": ""
+    },
+    "item_5": {
+        "key": "bergamo",
+        "name": "Bergamo",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/cebdcb1a-6999-11ed-b291-7ebdf633e818_bergamo.jpeg",
+        "desc": ""
+    },
+    "item_6": {
+        "key": "canotto-mortadela",
+        "name": "Canotto mortadela",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60d062e21f4cacd242668ca7/f38ea9ba-6754-11ed-a1fb-ee3299c60b36_canotto_mortadela.jpeg",
+        "desc": ""
+    },
+    "item_7": {
+        "key": "sendvic-sa-dimljenim-vratom",
+        "name": "Sendvič sa dimljenim vratom",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/89d21cba-699c-11ed-a64a-628de08e6b3c_sendvic_sa_dimljenim_vratom.jpeg",
+        "desc": ""
+    },
+    "item_8": {
+        "key": "canotto-bianco-nero",
+        "name": "Canotto bianco nero",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/65c050d4-b97b-11ec-a00d-da8baefeb390_canotto_nutela___bela_cokolada.jpeg",
+        "desc": ""
+    },
+    "item_9": {
+        "key": "canotto-sa-pistacima",
+        "name": "Canotto sa pistaćima",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60d062e21f4cacd242668ca7/d5483a0c-6754-11ed-a32c-ee3299c60b36_canotto_sa_pistacima.jpeg",
+        "desc": ""
+    },
+    "item_10": {
+        "key": "agapi",
+        "name": "Agapi",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/6459e116-b97f-11ec-bc1b-be68540f5dbe_agapi.jpeg",
+        "desc": ""
+    },
+    "item_11": {
+        "key": "tuna",
+        "name": "Tuna",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/dd9cae7c-b97b-11ec-9e77-aebe441130e7_tuna.jpeg",
+        "desc": ""
+    },
+    "item_12": {
+        "key": "pizza-sa-kulenom-32cm",
+        "name": "Pizza sa kulenom 32cm",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60d062e21f4cacd242668ca7/016235dc-6752-11ed-ace5-6eb39a104399_pizza_sa_kulenom.jpeg",
+        "desc": ""
+    },
+    "item_13": {
+        "key": "capricciosa",
+        "name": "Capricciosa",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/505b6ca4-69c2-11ed-909c-ce77d288990e_unnamed__4_.jpeg",
+        "desc": ""
+    },
+    "item_14": {
+        "key": "bacon",
+        "name": "Bacon",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/90c53f7c-b97d-11ec-9b39-1a04143a5406_bacon.jpeg",
+        "desc": ""
+    },
+    "item_15": {
+        "key": "margherita",
+        "name": "Margherita",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/596f5026-69c2-11ed-8419-36cf3eafd91d_unnamed__5_.jpeg",
+        "desc": ""
+    },
+    "item_16": {
+        "key": "vegeteriana",
+        "name": "Vegeteriana",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/bb71835e-b97b-11ec-b569-262df7fad0e8_vegetariana.jpeg",
+        "desc": ""
+    },
+    "item_17": {
+        "key": "tuna",
+        "name": "Tuna",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/dd9cae7c-b97b-11ec-9e77-aebe441130e7_tuna.jpeg",
+        "desc": ""
+    },
+    "item_18": {
+        "key": "bianca",
+        "name": "Bianca",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/ed09b67a-b97b-11ec-93b0-e211bdf2e3ac_bianca.jpeg",
+        "desc": ""
+    },
+    "item_19": {
+        "key": "gorgonzola-&-vrat",
+        "name": "Gorgonzola & vrat",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60d062e21f4cacd242668ca7/57b0d066-674c-11ed-afc7-5ed19d585a05_gorgonzola___vrat.jpeg",
+        "desc": ""
+    },
+    "item_20": {
+        "key": "bacon",
+        "name": "Bacon",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/90c53f7c-b97d-11ec-9b39-1a04143a5406_bacon.jpeg",
+        "desc": ""
+    },
+    "item_21": {
+        "key": "soprano---ljuta",
+        "name": "Soprano - ljuta",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/6135a3e6-69c2-11ed-ad6c-36dff3dba053_unnamed__6_.jpeg",
+        "desc": ""
+    },
+    "item_22": {
+        "key": "pizza-sa-kulenom-32cm",
+        "name": "Pizza sa kulenom 32cm",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60d062e21f4cacd242668ca7/016235dc-6752-11ed-ace5-6eb39a104399_pizza_sa_kulenom.jpeg",
+        "desc": ""
+    },
+    "item_23": {
+        "key": "pizza-sa-dimljenom-piletinom-32cm",
+        "name": "Pizza sa dimljenom piletinom 32cm",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60d062e21f4cacd242668ca7/3c036526-6752-11ed-8bbe-be713113aeb4_pizza_sa_dimljenom_piletinom.jpeg",
+        "desc": ""
+    },
+    "item_24": {
+        "key": "giros-pizza-32cm",
+        "name": "Giros pizza 32cm",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60d062e21f4cacd242668ca7/d99046aa-6753-11ed-bc4c-f67c4f26b2fb_giros_pizza.jpeg",
+        "desc": ""
+    },
+    "item_25": {
+        "key": "di-buffala",
+        "name": "Di Buffala",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/83359f30-b97f-11ec-abde-2aeb58f5584a_di_buffala.jpeg",
+        "desc": ""
+    },
+    "item_26": {
+        "key": "agapi",
+        "name": "Agapi",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/6459e116-b97f-11ec-bc1b-be68540f5dbe_agapi.jpeg",
+        "desc": ""
+    },
+    "item_27": {
+        "key": "bresaola",
+        "name": "Bresaola",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/6516ff42-6999-11ed-910e-aa298cb80447_bresaola__1_.jpeg",
+        "desc": ""
+    },
+    "item_28": {
+        "key": "agapi-sendvic",
+        "name": "Agapi sendvič",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/07f056b6-b97b-11ec-97f7-22fa86e19710_agapi_sendvic.jpeg",
+        "desc": ""
+    },
+    "item_29": {
+        "key": "sendvic-sa-sunkom",
+        "name": "Sendvič sa šunkom",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/7226054a-b97a-11ec-adcf-da8baefeb390_sendvic_sa_sunkom.jpeg",
+        "desc": ""
+    },
+    "item_30": {
+        "key": "sendvic-sa-tunom",
+        "name": "Sendvič sa tunom",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/f2ccfdc0-b97a-11ec-a5fa-1a04143a5406_sendvic_sa_tunjevinom.jpeg",
+        "desc": ""
+    },
+    "item_31": {
+        "key": "sendvic-sa-mortadelom-i-pestom",
+        "name": "Sendvič sa mortadelom i pestom",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/9df7af52-b97a-11ec-95a9-0e6035986bbe_sendvic_sa_mortadelom_i_pestom.jpeg",
+        "desc": ""
+    },
+    "item_32": {
+        "key": "sendvic-sa-sudzukom",
+        "name": "Sendvič sa sudžukom",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/d9dec924-b97a-11ec-9d35-06b635475109_sendvic_sa_sudzukom.jpeg",
+        "desc": ""
+    },
+    "item_33": {
+        "key": "sendvic-bresaola",
+        "name": "Sendvič Bresaola",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/7be9e6b2-6999-11ed-bf89-fecb05e980d0_bresaola_sendvic.jpeg",
+        "desc": ""
+    },
+    "item_34": {
+        "key": "sendvic-sa-dimljenim-vratom",
+        "name": "Sendvič sa dimljenim vratom",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/89d21cba-699c-11ed-a64a-628de08e6b3c_sendvic_sa_dimljenim_vratom.jpeg",
+        "desc": ""
+    },
+    "item_35": {
+        "key": "tornik",
+        "name": "Tornik",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/a16375ca-6999-11ed-b46d-ce69055a4e27_tornik.jpeg",
+        "desc": ""
+    },
+    "item_36": {
+        "key": "sendvic-sa-dimljenom-piletinom",
+        "name": "Sendvič sa dimljenom piletinom",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/bc0dbda4-6999-11ed-ae17-defc97dd8703_sendvic_sa_dimljenom_piletinom.jpeg",
+        "desc": ""
+    },
+    "item_37": {
+        "key": "bergamo",
+        "name": "Bergamo",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/cebdcb1a-6999-11ed-b291-7ebdf633e818_bergamo.jpeg",
+        "desc": ""
+    },
+    "item_38": {
+        "key": "caprese",
+        "name": "Caprese",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/e14f460a-6999-11ed-839e-bef08d500da0_caprese_sendvic.jpeg",
+        "desc": ""
+    },
+    "item_39": {
+        "key": "sendvic-sa-kulenom",
+        "name": "Sendvič sa kulenom",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/fe513646-6999-11ed-bdc4-fea0f9bfff87_sendvic_sa_kulenom.jpeg",
+        "desc": ""
+    },
+    "item_40": {
+        "key": "losos-sendvic",
+        "name": "Losos sendvič",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/67d641c4-699a-11ed-9bdf-a2183cb49642_losos_sendvic.jpeg",
+        "desc": ""
+    },
+    "item_41": {
+        "key": "canotto-cherry",
+        "name": "Canotto cherry",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/5421008a-b97b-11ec-8098-da8baefeb390_canotto_nutela___visnja.jpeg",
+        "desc": ""
+    },
+    "item_42": {
+        "key": "canotto-bianco-nero",
+        "name": "Canotto bianco nero",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/65c050d4-b97b-11ec-a00d-da8baefeb390_canotto_nutela___bela_cokolada.jpeg",
+        "desc": ""
+    },
+    "item_43": {
+        "key": "canotto-sunka",
+        "name": "Canotto šunka",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/2115362a-b97b-11ec-8d8d-76b6ff83cb56_canotto_sunka___kackavalj.jpeg",
+        "desc": ""
+    },
+    "item_44": {
+        "key": "canotto-slanina",
+        "name": "Canotto slanina",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/42341786-b97b-11ec-9e1f-82fbe140ec69_canotto_slanina___jaje.jpeg",
+        "desc": ""
+    },
+    "item_45": {
+        "key": "canotto-agapi",
+        "name": "Canotto agapi",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60d062e21f4cacd242668ca7/5df31f26-6754-11ed-909e-0abcc86cf7da_canotto_agapi.jpeg",
+        "desc": ""
+    },
+    "item_46": {
+        "key": "canotto-sa-pistacima",
+        "name": "Canotto sa pistaćima",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60d062e21f4cacd242668ca7/d5483a0c-6754-11ed-a32c-ee3299c60b36_canotto_sa_pistacima.jpeg",
+        "desc": ""
+    },
+    "item_47": {
+        "key": "canotto-mortadela",
+        "name": "Canotto mortadela",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60d062e21f4cacd242668ca7/f38ea9ba-6754-11ed-a1fb-ee3299c60b36_canotto_mortadela.jpeg",
+        "desc": ""
+    },
+    "item_48": {
+        "key": "canotto-margherita",
+        "name": "Canotto margherita",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/9eabe83e-699a-11ed-aa95-5e5f3b70a8d5_canotto_margherita.jpeg",
+        "desc": ""
+    },
+    "item_49": {
+        "key": "canotto-snickers",
+        "name": "Canotto snickers",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/c1679710-699a-11ed-8a3c-16f3a71c43fe_canotto_snickers.jpeg",
+        "desc": ""
+    },
+    "item_50": {
+        "key": "canotto-himberi",
+        "name": "Canotto himberi",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/d61015fc-699a-11ed-b8a4-02a206346860_canotto_himberi.jpeg",
+        "desc": ""
+    },
+    "item_51": {
+        "key": "rosa-0.5l",
+        "name": "Rosa 0.5l",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/bb5376bc-b97f-11ec-bd11-56e06bc7036d_negazirana_voda_rosa_0_5l__1_.jpeg",
+        "desc": ""
+    },
+    "item_52": {
+        "key": "coca-cola-0.33l",
+        "name": "Coca Cola 0.33l",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/92d495e0-b97f-11ec-aa55-725353ca0be7_coca_cola_0.33l__1_.jpeg",
+        "desc": ""
+    },
+    "item_53": {
+        "key": "fanta-0.33l",
+        "name": "Fanta 0.33l",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/9eadbe32-b97f-11ec-a0b6-fece12971e03_fanta_limenka_0.33.jpeg",
+        "desc": ""
+    },
+    "item_54": {
+        "key": "heineken-0.33l",
+        "name": "Heineken 0.33l",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/e8075ba6-b97f-11ec-9639-82fbe140ec69_8899851321374__1_.jpeg",
+        "desc": ""
+    },
+    "item_55": {
+        "key": "coca-cola-zero-0.33l",
+        "name": "Coca Cola Zero 0.33l",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/6253f565ffe6ea5eb1cbdc8d/d76b5200-1c6e-11ed-9502-f6df11f11222_zero.jpeg",
+        "desc": ""
+    }
+}

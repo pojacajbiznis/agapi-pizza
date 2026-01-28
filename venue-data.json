@@ -1,0 +1,21 @@
+{
+    "url": "https://www.google.com/maps/place/Agapi+pizza/@43.3232473,21.9066998,680m/data=!3m2!1e3!4b1!4m6!3m5!1s0x4755b19b710e7b87:0xcacc3f34860b25cc!8m2!3d43.3232473!4d21.9066998!16s%2Fg%2F11rw7mvnj8?entry=ttu&g_ep=EgoyMDI2MDEyMS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+    "name": "Agapi pizza",
+    "address": "Vojvode Tankosića 9, Niš 18000",
+    "phone": "061 1353517",
+    "email": null,
+    "openingHours": {
+        "Sunday": "2–11:30 PM",
+        "Monday": "9 AM–11:30 PM",
+        "Tuesday": "9 AM–11:30 PM",
+        "Wednesday": "9 AM–11:30 PM",
+        "Thursday": "9 AM–11:30 PM",
+        "Friday": "9 AM–11:30 PM",
+        "Saturday": "Closed"
+    },
+    "wolt": "https://wolt.com/sr/srb/nis/restaurant/agapi",
+    "glovo": "https://glovoapp.com/sr/rs/nis/stores/agapi-pizza",
+    "mister-d": "https://misterd.rs/place/agapi-pizza-dostava",
+    "instagram": "https://www.instagram.com/agapi.pizza/?hl=en",
+    "facebook": "https://www.facebook.com/agapi.pizza/"
+}
